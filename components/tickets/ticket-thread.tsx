@@ -12,7 +12,7 @@ import {
   MessageSquare,
   Send,
 } from "@keyline-icons/react/duotone";
-import { toast } from "sonner";
+import { toast } from "notch-toast";
 
 import { addReply } from "@/app/app/actions";
 import { Markdown } from "@/components/markdown";

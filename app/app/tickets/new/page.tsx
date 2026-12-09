@@ -34,7 +34,7 @@ export default async function NewTicketPage() {
       <PageHeader
         eyebrow="New request"
         title="What's going wrong?"
-        description="A clear title and a little detail get you a faster fix. You can add more once IT replies."
+        description="A clear title and a little detail help IT fix it faster. You can add more once they reply."
       />
 
       <NewTicketForm articles={articles} requesterName={viewer.name} />

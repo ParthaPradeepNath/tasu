@@ -49,7 +49,7 @@ export default async function OverviewPage() {
         <PageHeader
           eyebrow={format(new Date(), "EEEE, MMMM d")}
           title="IT overview"
-          description={`Triage first. ${data.unassigned} unassigned, ${data.waiting} waiting on requesters, and ${data.breaching} at SLA risk right now.`}
+          description={`${data.unassigned} unassigned, ${data.waiting} waiting on requesters, ${data.breaching} at SLA risk right now.`}
           actions={
             <>
               <Button asChild variant="secondary" size="md">

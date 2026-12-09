@@ -15,7 +15,7 @@ import {
   X,
 } from "@keyline-icons/react/duotone";
 import { AnimatePresence, motion } from "motion/react";
-import { toast } from "sonner";
+import { toast } from "notch-toast";
 
 import { bulkUpdateTickets } from "@/app/app/actions";
 import { GlassBadge } from "@/components/liquid-glass";
@@ -31,12 +31,7 @@ import {
 import type { Priority, TicketStatus } from "@/generated/prisma/enums";
 import { useWebHaptics } from "@/hooks/use-web-haptics";
 import type { Role } from "@/lib/permissions";
-import {
-  PRIORITY_META,
-  PRIORITY_ORDER,
-  STATUS_META,
-  STATUS_ORDER,
-} from "@/lib/status";
+import { PRIORITY_META, PRIORITY_ORDER, STATUS_ORDER } from "@/lib/status";
 import type { TicketListItem } from "@/lib/tickets";
 import { cn } from "@/lib/utils";
 
@@ -59,9 +54,7 @@ const STAFF_STATUS_LABEL: Record<TicketStatus, string> = {
 };
 
 function statusMessage(status: TicketStatus) {
-  if (status === "RESOLVED") return "Marked resolved";
-  if (status === "CLOSED") return "Tickets closed";
-  return `Moved to ${STATUS_META[status].label.toLowerCase()}`;
+  return `Moved to ${STAFF_STATUS_LABEL[status].toLowerCase()}`;
 }
 
 export function QueueBulkList({
@@ -116,18 +109,15 @@ export function QueueBulkList({
 
       if ((result.updated ?? 0) === 0) {
         triggerHaptic("light");
-        toast.info("No changes needed", {
-          description: "Those tickets already match.",
-        });
+        toast.info("No changes made — those tickets already match.");
         return;
       }
 
+      const count = result.updated;
       triggerHaptic("success");
-      toast.success(message, {
-        description: `${result.updated} ${
-          result.updated === 1 ? "ticket" : "tickets"
-        } updated.`,
-      });
+      toast.success(
+        `${message} — ${count} ${count === 1 ? "ticket" : "tickets"} updated.`
+      );
       router.refresh();
     });
   }
@@ -324,7 +314,9 @@ export function QueueBulkList({
                 ))}
                 <DropdownMenuSeparator />
                 <DropdownMenuItem
-                  onSelect={() => apply({ status: "CLOSED" }, "Tickets closed")}
+                  onSelect={() =>
+                    apply({ status: "CLOSED" }, statusMessage("CLOSED"))
+                  }
                 >
                   <StatusDot status="CLOSED" />
                   Close tickets

@@ -4,7 +4,7 @@ import * as React from "react";
 
 import { useRouter } from "next/navigation";
 
-import { toast } from "sonner";
+import { toast } from "notch-toast";
 
 import { updateTicket } from "@/app/app/actions";
 import { PriorityBars } from "@/components/tickets/priority-bars";

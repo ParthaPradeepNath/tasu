@@ -14,7 +14,7 @@ import {
   UserPlus as UserRoundPlus,
   CircleX as XCircle,
 } from "@keyline-icons/react/duotone";
-import { toast } from "sonner";
+import { toast } from "notch-toast";
 
 import { updateTicket } from "@/app/app/actions";
 import { Button } from "@/components/ui/button";

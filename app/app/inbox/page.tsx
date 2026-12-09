@@ -83,7 +83,7 @@ export default async function InboxPage({
         title="Inbox"
         description={
           staff
-            ? "Replies across the desk, plus the tickets that are waiting on a decision from you."
+            ? "Replies across the desk, plus the tickets assigned to you that need attention."
             : "Everything IT has said about your tickets, in one place. Reply once and it keeps moving."
         }
         actions={
