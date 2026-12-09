@@ -1,6 +1,9 @@
 import Link from "next/link";
 
-import { MessageSquareText, Sparkles } from "lucide-react";
+import {
+  MessageSquareLines as MessageSquareText,
+  Sparkles,
+} from "@keyline-icons/react/duotone";
 
 import { GlassBadge } from "@/components/liquid-glass";
 import { StatusDot } from "@/components/tickets/status-chip";

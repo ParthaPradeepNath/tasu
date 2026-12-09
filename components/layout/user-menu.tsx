@@ -13,8 +13,8 @@ import {
   Monitor,
   Moon,
   Sun,
-  Ticket,
-} from "lucide-react";
+  Coupon as Ticket,
+} from "@keyline-icons/react/duotone";
 
 import { Avatar } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";

@@ -8,12 +8,12 @@ import {
   Check,
   CircleDot,
   Clock,
-  Ellipsis,
-  Loader2,
+  MoreHorizontal as Ellipsis,
+  LoaderCircle as Loader2,
   RotateCcw,
-  UserRoundPlus,
-  XCircle,
-} from "lucide-react";
+  UserPlus as UserRoundPlus,
+  CircleX as XCircle,
+} from "@keyline-icons/react/duotone";
 import { toast } from "sonner";
 
 import { updateTicket } from "@/app/app/actions";

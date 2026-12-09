@@ -5,22 +5,22 @@ import * as React from "react";
 import { useTheme } from "next-themes";
 import { useRouter } from "next/navigation";
 
-import { Command } from "cmdk";
 import {
   BookOpen,
-  ChartNoAxesColumn,
+  ChartColumn as ChartNoAxesColumn,
   CornerDownLeft,
   FileText,
   Inbox,
   LayoutDashboard,
-  Loader2,
+  LoaderCircle as Loader2,
   LogOut,
   Moon,
   Plus,
   Search,
   Sun,
-  Ticket,
-} from "lucide-react";
+  Coupon as Ticket,
+} from "@keyline-icons/react/duotone";
+import { Command } from "cmdk";
 
 import { Kbd } from "@/components/ui/kbd";
 import { useWebHaptics } from "@/hooks/use-web-haptics";

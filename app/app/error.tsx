@@ -4,7 +4,7 @@ import * as React from "react";
 
 import Link from "next/link";
 
-import { RotateCcw, TriangleAlert } from "lucide-react";
+import { RotateCcw, TriangleAlert } from "@keyline-icons/react/duotone";
 
 import { Button } from "@/components/ui/button";
 

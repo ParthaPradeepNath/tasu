@@ -12,7 +12,7 @@ import {
   Sparkles,
   ThumbsUp,
   X,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 
 import { plainText, readingMinutes } from "@/components/markdown";
 import { CategoryIcon } from "@/components/tickets/category-icon";

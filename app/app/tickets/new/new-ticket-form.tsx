@@ -10,12 +10,12 @@ import {
   BookOpen,
   Check,
   CornerDownLeft,
-  Loader2,
+  LoaderCircle as Loader2,
   Plus,
   Sparkles,
   TriangleAlert,
   X,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 
 import { type ActionState, createTicket } from "@/app/app/actions";
 import { Markdown } from "@/components/markdown";

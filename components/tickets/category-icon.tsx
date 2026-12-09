@@ -1,4 +1,10 @@
-import { AppWindow, CircleHelp, KeyRound, Laptop, Wifi } from "lucide-react";
+import {
+  AppWindow,
+  CircleQuestion as CircleHelp,
+  KeyRound,
+  Laptop,
+  Wifi,
+} from "@keyline-icons/react/duotone";
 
 import type { Category } from "@/generated/prisma/enums";
 import { CATEGORY_META } from "@/lib/status";

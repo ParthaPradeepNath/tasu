@@ -28,7 +28,7 @@ export type GlassButtonProps = {
   /** Glass look. Default `clear`. */
   material?: GlassMaterial;
   size?: GlassButtonSize;
-  /** An icon element (e.g. a lucide-react icon). */
+  /** An icon element (e.g. a @keyline-icons/react icon). */
   icon?: ReactNode;
   iconPosition?: "start" | "end";
   /** Clear glass: how much tint covers the backdrop (0–1). */

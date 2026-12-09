@@ -2,7 +2,7 @@
 
 import * as React from "react";
 
-import { Check, ChevronDown, Search } from "lucide-react";
+import { Check, ChevronDown, Search } from "@keyline-icons/react/duotone";
 
 import {
   Popover,

@@ -1,13 +1,13 @@
 import Link from "next/link";
 
-import { format, isToday, isYesterday } from "date-fns";
 import {
   ArrowRight,
-  CheckCheck,
+  DoubleCheck as CheckCheck,
   Inbox as InboxIcon,
   Lock,
-  MessageSquareText,
-} from "lucide-react";
+  MessageSquareLines as MessageSquareText,
+} from "@keyline-icons/react/duotone";
+import { format, isToday, isYesterday } from "date-fns";
 
 import { plainText } from "@/components/markdown";
 import { StatusDot } from "@/components/tickets/status-chip";

@@ -4,7 +4,7 @@ import * as React from "react";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
-import { Search, X } from "lucide-react";
+import { Search, X } from "@keyline-icons/react/duotone";
 
 import { Button } from "@/components/ui/button";
 import {

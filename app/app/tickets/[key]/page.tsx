@@ -6,13 +6,13 @@ import {
   ArrowLeft,
   ArrowUpRight,
   BookOpen,
-  Building2,
+  Building as Building2,
   Clock,
   Mail,
   ShieldCheck,
   Timer,
   TriangleAlert,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 
 import { StatusChip } from "@/components/tickets/status-chip";
 import { TicketActions } from "@/components/tickets/ticket-actions";

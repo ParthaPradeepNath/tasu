@@ -283,21 +283,21 @@ client/src
 └─ styles/         tokens.css, globals.css
 ```
 
-| Concern         | Choice                                    | Why                                                                       |
-| --------------- | ----------------------------------------- | ------------------------------------------------------------------------- |
-| Build           | Vite + React + TypeScript                 | fast, and types keep a 4-collection model sane                            |
-| Styling         | Tailwind v4 (`@theme` tokens)             | tokens live in CSS, shadcn-compatible                                     |
-| Primitives      | shadcn/ui (Radix)                         | you need accessible Popover/Dialog/Command — build-from-scratch eats days |
-| Icons           | lucide-react, 16px, `strokeWidth={1.5}`   | matches Linear's line weight                                              |
-| Server state    | TanStack Query                            | optimistic updates, cache invalidation, prefetch                          |
-| Client state    | Zustand                                   | palette open, selected row, sidebar collapsed. Nothing else belongs here  |
-| Routing         | react-router (`createBrowserRouter`)      | nested layouts: `/login`, `/app/...`                                      |
-| Forms           | react-hook-form + zod                     | pair with the server schema                                               |
-| Markdown        | react-markdown + remark-gfm               | ticket bodies + KB                                                        |
-| Dates           | date-fns + `formatDistanceToNowStrict`    | "3h ago", tabular numbers                                                 |
-| Charts          | Recharts, restyled                        | thin strokes, no gridline clutter                                         |
-| Drag & drop     | dnd-kit (only if you ship the board view) |                                                                           |
-| Command palette | cmdk                                      |                                                                           |
+| Concern         | Choice                                           | Why                                                                       |
+| --------------- | ------------------------------------------------ | ------------------------------------------------------------------------- |
+| Build           | Vite + React + TypeScript                        | fast, and types keep a 4-collection model sane                            |
+| Styling         | Tailwind v4 (`@theme` tokens)                    | tokens live in CSS, shadcn-compatible                                     |
+| Primitives      | shadcn/ui (Radix)                                | you need accessible Popover/Dialog/Command — build-from-scratch eats days |
+| Icons           | keyline-icons duotone, 16px, `strokeWidth={1.5}` | matches Linear's line weight                                              |
+| Server state    | TanStack Query                                   | optimistic updates, cache invalidation, prefetch                          |
+| Client state    | Zustand                                          | palette open, selected row, sidebar collapsed. Nothing else belongs here  |
+| Routing         | react-router (`createBrowserRouter`)             | nested layouts: `/login`, `/app/...`                                      |
+| Forms           | react-hook-form + zod                            | pair with the server schema                                               |
+| Markdown        | react-markdown + remark-gfm                      | ticket bodies + KB                                                        |
+| Dates           | date-fns + `formatDistanceToNowStrict`           | "3h ago", tabular numbers                                                 |
+| Charts          | Recharts, restyled                               | thin strokes, no gridline clutter                                         |
+| Drag & drop     | dnd-kit (only if you ship the board view)        |                                                                           |
+| Command palette | cmdk                                             |                                                                           |
 
 ### App shell
 

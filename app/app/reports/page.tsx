@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { BookOpen, Download, Target } from "lucide-react";
+import { BookOpen, Download, Target } from "@keyline-icons/react/duotone";
 
 import { ChartLegend, VolumeChart } from "@/components/dashboard/volume-chart";
 import { CategoryIcon } from "@/components/tickets/category-icon";

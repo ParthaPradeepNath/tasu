@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { Compass } from "lucide-react";
+import { Compass } from "@keyline-icons/react/duotone";
 
 import { Button } from "@/components/ui/button";
 

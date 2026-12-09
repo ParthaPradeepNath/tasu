@@ -7,11 +7,11 @@ import { useRouter } from "next/navigation";
 
 import {
   CornerDownLeft,
-  Loader2,
+  LoaderCircle as Loader2,
   Lock,
   MessageSquare,
   Send,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 import { toast } from "sonner";
 
 import { addReply } from "@/app/app/actions";

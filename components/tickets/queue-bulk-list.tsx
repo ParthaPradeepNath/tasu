@@ -9,11 +9,11 @@ import {
   ChevronDown,
   CircleDot,
   Flag,
-  Loader2,
+  LoaderCircle as Loader2,
   Minus,
-  UserRoundPlus,
+  UserPlus as UserRoundPlus,
   X,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 import { AnimatePresence, motion } from "motion/react";
 import { toast } from "sonner";
 

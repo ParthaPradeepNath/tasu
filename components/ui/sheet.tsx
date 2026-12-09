@@ -2,8 +2,8 @@
 
 import * as React from "react";
 
+import { X as XIcon } from "@keyline-icons/react/duotone";
 import { cn } from "cn";
-import { XIcon } from "lucide-react";
 import { Dialog as SheetPrimitive } from "radix-ui";
 
 import { Button } from "@/components/ui/button";

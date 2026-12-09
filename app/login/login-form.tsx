@@ -7,10 +7,10 @@ import { useRouter } from "next/navigation";
 import {
   ArrowRight,
   CornerDownLeft,
-  Loader2,
-  LockKeyhole,
+  LoaderCircle as Loader2,
+  Lock as LockKeyhole,
   TriangleAlert,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 
 import { Logo, Wordmark } from "@/components/brand";
 import { GlassButton, GlassCard } from "@/components/liquid-glass";

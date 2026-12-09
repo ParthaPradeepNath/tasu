@@ -3,7 +3,7 @@
 import * as React from "react";
 
 import * as DropdownPrimitive from "@radix-ui/react-dropdown-menu";
-import { Check } from "lucide-react";
+import { Check } from "@keyline-icons/react/duotone";
 
 import { cn } from "@/lib/utils";
 

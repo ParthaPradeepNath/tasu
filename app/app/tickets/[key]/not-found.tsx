@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { FileQuestion } from "lucide-react";
+import { FileSearch as FileQuestion } from "@keyline-icons/react/duotone";
 
 import { Button } from "@/components/ui/button";
 

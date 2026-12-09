@@ -2,9 +2,9 @@
 
 import * as React from "react";
 
+import { PanelLeft as PanelLeftIcon } from "@keyline-icons/react/duotone";
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "cn";
-import { PanelLeftIcon } from "lucide-react";
 import { Slot } from "radix-ui";
 
 import { Button } from "@/components/ui/button";

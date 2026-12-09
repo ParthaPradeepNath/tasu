@@ -4,7 +4,7 @@ import * as React from "react";
 
 import { useTheme } from "next-themes";
 
-import { Monitor, Moon, Sun } from "lucide-react";
+import { Monitor, Moon, Sun } from "@keyline-icons/react/duotone";
 import { motion } from "motion/react";
 
 import { Button } from "@/components/ui/button";

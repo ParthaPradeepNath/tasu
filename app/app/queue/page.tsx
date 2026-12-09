@@ -1,6 +1,11 @@
 import Link from "next/link";
 
-import { CheckCircle2, Inbox, Plus, SearchX } from "lucide-react";
+import {
+  CircleCheck as CheckCircle2,
+  Inbox,
+  Plus,
+  SearchX,
+} from "@keyline-icons/react/duotone";
 
 import { QueueBulkList } from "@/components/tickets/queue-bulk-list";
 import { TicketFilterBar } from "@/components/tickets/ticket-filters";

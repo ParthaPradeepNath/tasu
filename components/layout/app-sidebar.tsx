@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 
-import { Plus, Search } from "lucide-react";
+import { Plus, Search } from "@keyline-icons/react/duotone";
 
 import { Logo, Wordmark } from "@/components/brand";
 import { UserMenu } from "@/components/layout/user-menu";

@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { ChevronRight } from "lucide-react";
+import { ChevronRight } from "@keyline-icons/react/duotone";
 
 import { CategoryIcon } from "@/components/tickets/category-icon";
 import { PriorityBars } from "@/components/tickets/priority-bars";

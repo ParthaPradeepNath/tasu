@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { BookOpen, Plus } from "lucide-react";
+import { BookOpen, Plus } from "@keyline-icons/react/duotone";
 
 import { Button } from "@/components/ui/button";
 import { PageHeader } from "@/components/ui/page-header";

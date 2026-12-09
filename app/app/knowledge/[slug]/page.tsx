@@ -8,10 +8,10 @@ import {
   BookOpen,
   Clock3,
   Eye,
-  LifeBuoy,
-  Pencil,
+  Lifebuoy as LifeBuoy,
+  Pen as Pencil,
   Plus,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 
 import { GlassBadge } from "@/components/liquid-glass";
 import {

@@ -1,4 +1,6 @@
-import type { LucideIcon } from "lucide-react";
+import type { ComponentType } from "react";
+
+import type { IconProps } from "@keyline-icons/react/duotone";
 
 import { cn } from "@/lib/utils";
 
@@ -9,7 +11,7 @@ export function EmptyState({
   action,
   className,
 }: {
-  icon: LucideIcon;
+  icon: ComponentType<IconProps>;
   title: string;
   description?: string;
   action?: React.ReactNode;

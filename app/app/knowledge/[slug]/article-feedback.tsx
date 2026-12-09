@@ -2,7 +2,7 @@
 
 import * as React from "react";
 
-import { Check, ThumbsDown, ThumbsUp } from "lucide-react";
+import { Check, ThumbsDown, ThumbsUp } from "@keyline-icons/react/duotone";
 import { motion } from "motion/react";
 
 import { markArticleView, voteArticle } from "@/app/app/actions";

@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft } from "@keyline-icons/react/duotone";
 
 import { PageHeader } from "@/components/ui/page-header";
 import { prisma } from "@/lib/prisma";

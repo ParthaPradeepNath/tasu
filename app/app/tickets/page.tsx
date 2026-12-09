@@ -1,6 +1,11 @@
 import Link from "next/link";
 
-import { Inbox, Plus, SearchX, Ticket } from "lucide-react";
+import {
+  Inbox,
+  Plus,
+  SearchX,
+  Coupon as Ticket,
+} from "@keyline-icons/react/duotone";
 
 import { GroupedTicketList } from "@/components/tickets/grouped-ticket-list";
 import { TicketFilterBar } from "@/components/tickets/ticket-filters";

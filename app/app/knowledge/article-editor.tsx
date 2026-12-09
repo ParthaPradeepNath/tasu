@@ -11,13 +11,13 @@ import {
   Check,
   CornerDownLeft,
   Eye,
-  Loader2,
-  Pencil,
+  LoaderCircle as Loader2,
+  Pen as Pencil,
   Save,
   Sparkles,
   TriangleAlert,
   X,
-} from "lucide-react";
+} from "@keyline-icons/react/duotone";
 import { motion, useReducedMotion } from "motion/react";
 
 import { type ActionState, saveArticle } from "@/app/app/actions";

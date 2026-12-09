@@ -1,14 +1,14 @@
 import Link from "next/link";
 
-import { format } from "date-fns";
 import {
   ArrowRight,
   ArrowUpRight,
   BookOpen,
   Inbox,
   Plus,
-  Ticket,
-} from "lucide-react";
+  Coupon as Ticket,
+} from "@keyline-icons/react/duotone";
+import { format } from "date-fns";
 
 import { ActivityFeed, EmptyFeed } from "@/components/dashboard/activity-feed";
 import { ChartLegend, VolumeChart } from "@/components/dashboard/volume-chart";

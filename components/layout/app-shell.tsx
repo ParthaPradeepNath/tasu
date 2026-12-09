@@ -7,13 +7,13 @@ import { usePathname } from "next/navigation";
 
 import {
   BookOpen,
-  ChartNoAxesColumn,
+  ChartColumn as ChartNoAxesColumn,
   ChevronRight,
   Inbox,
   LayoutDashboard,
   Search,
-  Ticket,
-} from "lucide-react";
+  Coupon as Ticket,
+} from "@keyline-icons/react/duotone";
 
 import {
   AppSidebar,
