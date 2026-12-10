@@ -19,7 +19,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
       <MotionConfig reducedMotion="user">
         <TooltipPrimitive.Provider delayDuration={300} skipDelayDuration={150}>
           {children}
-          <NotchToaster position="bottom-center" mode="attached" />
+          <NotchToaster position="bottom-center" mode="floating" />
         </TooltipPrimitive.Provider>
       </MotionConfig>
     </NextThemesProvider>
